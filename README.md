@@ -45,7 +45,6 @@ Example:
 ```bash
 cd /home
 cd
-cd
 ```
 
 ###  Input Redirection (`<`)
